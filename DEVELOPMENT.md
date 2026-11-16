@@ -1,6 +1,12 @@
 # Development
 
-This guide is for contributors and maintainers. End users should open the hosted app at <https://sheet-merger-80c7.onrender.com/>.
+This guide is for contributors and maintainers. End users should open the hosted app at <https://sheet-merger.quinn-qin.workers.dev/>.
+
+## Workspace and promotion assets
+
+The canonical checkout is `/Users/a1234/Projects/sheet-merger`. The former `personal/sheet-merger` compatibility symlink was removed at Quinn's request. Existing editing projects that reference that old absolute path need media relinking to the canonical checkout. Use the canonical path for new work.
+
+Keep product-specific scripts, narration, source captures, Premiere projects, thumbnails and final promotional exports inside `promo/`. This directory is part of the local product workspace and is currently ignored by Git; moving the checkout does not back up ignored media to GitHub. Preserve its contents and existing media references. A separate media backup can be arranged independently.
 
 ## Architecture
 
@@ -21,19 +27,13 @@ Vite serves the development app at <http://127.0.0.1:5173>.
 
 On macOS, `./setup.sh` installs frontend dependencies and creates a production build. `./start.command` serves that build locally at <http://127.0.0.1:4173> and opens it in the browser.
 
-## Render deployment
+## Cloudflare deployment
 
-The root `render.yaml` defines one Render static site:
+The live app is https://sheet-merger.quinn-qin.workers.dev/ . See [DEPLOYMENT.md](DEPLOYMENT.md) for Git-connected builds, manual deployment and browser-data migration. Pushes to the existing repository's `main` branch deploy its static assets to Cloudflare.
 
-| Setting | Value |
-| --- | --- |
-| Runtime | Static |
-| Build command | `npm --prefix frontend ci && npm --prefix frontend run build` |
-| Publish directory | `frontend/dist` |
+The root `wrangler.jsonc` builds `frontend/dist`; `frontend/public/_headers` and `_redirects` preserve security headers, caching and the root/index behavior needed by the offline service worker. No application backend, runtime secret, database or object-storage binding is required.
 
-The Blueprint does not require Python, a start command, a persistent disk, a database, or environment variables. Changes pushed to `main` are deployed through the connected Render Blueprint.
-
-Templates and rules are stored per browser and site origin. The default Render domain and a future custom domain therefore use separate browser data; export the rule library before changing domains when data needs to be migrated.
+The retained `render.yaml` is rollback documentation. Render auto-deploy is disabled; the old site remains temporarily available for origin-local data export. Changing origins does not transfer IndexedDB or service-worker state. Export rules/workspace backups from the old site and import them at the new one when needed; original spreadsheets remain separate.
 
 ## Checks
 

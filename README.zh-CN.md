@@ -12,11 +12,11 @@
 - **导出**：生成只含有效合并记录的单工作表 `.xlsx` 文件。
 - **语言**：默认英文，可切换简体中文。
 
-[打开应用](https://sheet-merger-80c7.onrender.com/) · [使用指南](#使用指南) · [常见问题](#常见问题) · [源代码](#源代码)
+[打开应用](https://sheet-merger.quinn-qin.workers.dev/) · [使用指南](#使用指南) · [常见问题](#常见问题) · [源代码](#源代码)
 
 ## 打开应用
 
-### [打开归表 →](https://sheet-merger-80c7.onrender.com/)
+### [打开归表 →](https://sheet-merger.quinn-qin.workers.dev/)
 
 无需安装或注册账号。建议使用最新版浏览器，安卓系统可使用 Chrome 或 Edge。表格在浏览器内处理，不会上传到应用服务器。
 
@@ -172,7 +172,7 @@ v1.1.1 新增：按记录对比两次导出的表格，行顺序可以不同。
 
 ## 源代码
 
-本仓库面向贡献者和代码审阅者。普通用户请直接使用[在线应用](https://sheet-merger-80c7.onrender.com/)，无需在本地安装项目。架构、本地开发、Render 部署和测试命令见 [DEVELOPMENT.md](DEVELOPMENT.md)。
+本仓库面向贡献者和代码审阅者。普通用户请直接使用[在线应用](https://sheet-merger.quinn-qin.workers.dev/)，无需在本地安装项目。架构、本地开发、Render 部署和测试命令见 [DEVELOPMENT.md](DEVELOPMENT.md)。
 
 ## 许可证
 

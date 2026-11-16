@@ -12,11 +12,11 @@ Use it for student grades, inventory lists, order records, or any tables that ne
 - **Export:** one `.xlsx` worksheet containing valid merged records.
 - **Languages:** English by default, with a Simplified Chinese switch.
 
-[Open the app](https://sheet-merger-80c7.onrender.com/) · [User guide](#user-guide) · [Common questions](#common-questions) · [Source code](#source-code)
+[Open the app](https://sheet-merger.quinn-qin.workers.dev/) · [User guide](#user-guide) · [Common questions](#common-questions) · [Source code](#source-code)
 
 ## Open the app
 
-### [Open Sheet Merger →](https://sheet-merger-80c7.onrender.com/)
+### [Open Sheet Merger →](https://sheet-merger.quinn-qin.workers.dev/)
 
 No installation or account is required. Use a current browser, including Chrome or Edge on Android. Spreadsheets are processed inside the browser and are not uploaded to the application server.
 
@@ -172,7 +172,7 @@ The template-file format identifiers are retained for compatibility with earlier
 
 ## Source code
 
-This public repository is for contributors and reviewers. End users should use the [online app](https://sheet-merger-80c7.onrender.com/) rather than setting up the project locally. Architecture, local setup, Render deployment, and test commands are documented in [DEVELOPMENT.md](DEVELOPMENT.md).
+This public repository is for contributors and reviewers. End users should use the [online app](https://sheet-merger.quinn-qin.workers.dev/) rather than setting up the project locally. Architecture, local setup, Render deployment, and test commands are documented in [DEVELOPMENT.md](DEVELOPMENT.md).
 
 ## License
 

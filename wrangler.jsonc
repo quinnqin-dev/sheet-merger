@@ -3,6 +3,7 @@
   "name": "sheet-merger",
   "compatibility_date": "2026-11-16",
   "workers_dev": true,
+  "preview_urls": false,
   "assets": {
     "directory": "./frontend/dist",
     "html_handling": "none",
