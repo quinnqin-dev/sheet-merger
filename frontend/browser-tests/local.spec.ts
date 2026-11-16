@@ -75,7 +75,7 @@ test("five steps work offline, output is typed, and files/results restore after 
   await reopened.getByRole("combobox",{name:"Language / 语言"}).selectOption("en");
   await reopened.getByRole("button",{name:"New batch",exact:true}).click();await expect(reopened.getByRole("dialog").getByRole("combobox")).toHaveCount(0);
   await reopened.getByRole("dialog").getByRole("button",{name:"New batch",exact:true}).click();await expect(reopened.locator(".empty-files")).toBeVisible();
-  expect(requests.every(r=>r.method==="GET" && new URL(r.url).origin==="http://127.0.0.1:4178")).toBe(true);expect(requests.some(r=>r.url.includes("/api"))).toBe(false);expect(errors).toEqual([]);
+  expect(requests.every(r=>r.method==="GET" && new URL(r.url).origin===new URL(reopened.url()).origin)).toBe(true);expect(requests.some(r=>r.url.includes("/api"))).toBe(false);expect(errors).toEqual([]);
 });
 
 test("template save falls back to a JSON download, and delete requires confirmation",async({page,context})=>{

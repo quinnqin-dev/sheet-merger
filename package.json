@@ -1,0 +1,12 @@
+{
+  "name": "sheet-merger-deployment",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix frontend run build",
+    "deploy": "wrangler deploy",
+    "dev:cloudflare": "wrangler dev --ip 127.0.0.1 --port 4180"
+  },
+  "devDependencies": {
+    "wrangler": "4.162.0"
+  }
+}

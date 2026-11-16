@@ -30,3 +30,6 @@ frontend/playwright-report/
 
 # Local promotion production assets
 /promo/
+
+# Local Cloudflare development state
+.wrangler/

@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sheet-merger",
+  "compatibility_date": "2026-11-16",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./frontend/dist",
+    "html_handling": "none",
+    "not_found_handling": "404-page"
+  },
+  "build": {
+    "command": "npm --prefix frontend run build",
+    "watch_dir": ["frontend/src", "frontend/public", "shared/locales"]
+  },
+  "observability": { "enabled": false }
+}
