@@ -2,7 +2,7 @@
 
 Version: **1.1.1**. Compare spreadsheet exports by record ID alongside the existing batch-merge workflow.
 
-Workspace: `/Users/a1234/Projects/sheet-merger` since 2026-11-16. The former `personal/sheet-merger` compatibility symlink has been removed at Quinn's request; use the canonical path for launchers and media references. Promotional assets remain inside `promo/`, with the existing Git ignore rule preserved. The Render deployment, release version and application behavior are unchanged by this directory reorganization.
+Workspace: the canonical local checkout since 2026-11-16. The former `personal/sheet-merger` compatibility symlink has been removed at Quinn's request; use the canonical checkout for launchers and media references. Promotional assets remain inside `promo/`, with the existing Git ignore rule preserved. The Render deployment, release version and application behavior are unchanged by this directory reorganization.
 
 ## Cloudflare migration preparation — 2026-11-16
 

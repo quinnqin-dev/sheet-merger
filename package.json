@@ -4,7 +4,8 @@
   "scripts": {
     "build": "npm --prefix frontend run build",
     "deploy": "wrangler deploy",
-    "dev:cloudflare": "wrangler dev --ip 127.0.0.1 --port 4180"
+    "dev:cloudflare": "wrangler dev --ip 127.0.0.1 --port 4180",
+    "scrub:report": "node scripts/scrub-report-paths.mjs"
   },
   "devDependencies": {
     "wrangler": "4.162.0"

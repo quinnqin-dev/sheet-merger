@@ -4,7 +4,7 @@ This guide is for contributors and maintainers. End users should open the hosted
 
 ## Workspace and promotion assets
 
-The canonical checkout is `/Users/a1234/Projects/sheet-merger`. The former `personal/sheet-merger` compatibility symlink was removed at Quinn's request. Existing editing projects that reference that old absolute path need media relinking to the canonical checkout. Use the canonical path for new work.
+The canonical checkout is the repository root wherever you clone it. The former `personal/sheet-merger` compatibility symlink was removed at Quinn's request. Existing editing projects that reference that old absolute path need media relinking to the canonical checkout. Use the canonical checkout for new work.
 
 Keep product-specific scripts, narration, source captures, Premiere projects, thumbnails and final promotional exports inside `promo/`. This directory is part of the local product workspace and is currently ignored by Git; moving the checkout does not back up ignored media to GitHub. Preserve its contents and existing media references. A separate media backup can be arranged independently.
 

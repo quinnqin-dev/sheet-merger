@@ -11,7 +11,7 @@
     "format": "prettier --write src vite.config.ts",
     "format:check": "prettier --check src vite.config.ts",
     "preview": "vite preview",
-    "test:browser": "playwright test"
+    "test:browser": "playwright test && npm --prefix .. run scrub:report"
   },
   "dependencies": {
     "@noble/hashes": "1.8.0",
